@@ -1,7 +1,7 @@
 # CampusFest 2025 Growth Center (RISA Growth APM, Challenge A: Attendee Growth)
 
 **Author:** Rajarshe Bairagi · **City:** Bengaluru · **Challenge:** A (attendee growth)
-**Live app:** `<paste your Vercel URL>` · **Repo:** https://github.com/Raj-B2003/campusfest-growth-center
+**Live app:** https://campusfest-growth-center-gamma.vercel.app · **Repo:** https://github.com/Raj-B2003/campusfest-growth-center
 **Strategy deck:** `Rajarshe_Bairagi_RISA_Assessment.pdf` (3 slides, uploaded separately)
 
 ## 1. What this is
